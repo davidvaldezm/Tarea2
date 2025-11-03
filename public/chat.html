@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Chat • Sala</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="/css/styles.css" rel="stylesheet" />
+</head>
+<body data-page="chat">
+  <div class="chat-wrap">
+    <header class="chat-header">
+      <h2 id="room-title">Sala:</h2>
+      <div class="chat-actions">
+        <button id="leave-room" class="secondary">Salir de la sala</button>
+        <button id="logout" class="danger">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <main id="messages" class="messages"></main>
+
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" type="text" placeholder="Escribe un mensaje..." autocomplete="off" />
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/js/client.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+:root {
+  --bg: #0f172a;
+  --card: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --mine: #1d4ed8;
+  --other: #334155;
+  --system: #0f766e;
+  --danger: #dc2626;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  background: var(--bg); color: var(--text);
+}
+
+.container {
+  max-width: 520px; margin: 6rem auto; padding: 0 1rem;
+}
+
+h1, h2 { margin: 0 0 1rem; }
+
+.card {
+  background: var(--card); border-radius: 12px; padding: 1rem; display: grid; gap: .75rem;
+}
+.card input, .card select {
+  padding: .6rem .8rem; border-radius: 8px; border: 1px solid #1f2937; background: #0b1220; color: var(--text);
+}
+.card button, .chat-form button, .chat-actions button {
+  padding: .6rem .9rem; border: 0; border-radius: 10px; cursor: pointer;
+  background: #2563eb; color: white; font-weight: 600;
+}
+.chat-actions .secondary { background: #475569; }
+.chat-actions .danger { background: var(--danger); }
+
+.chat-wrap { max-width: 900px; margin: 0 auto; height: 100vh; display: grid; grid-template-rows: auto 1fr auto; }
+.chat-header {
+  display: flex; justify-content: space-between; align-items: center; padding: 1rem;
+  border-bottom: 1px solid #1f2937;
+}
+.messages {
+  padding: 1rem; overflow-y: auto; display: flex; flex-direction: column; gap: .5rem;
+  background: #0b1220;
+}
+.msg { max-width: 70%; padding: .6rem .8rem; border-radius: 12px; }
+.msg-header { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: .25rem; font-size: .85rem; color: var(--muted); }
+.msg-text { white-space: pre-wrap; word-wrap: break-word; }
+.msg-mine { align-self: flex-end; background: var(--mine); }
+.msg-other { align-self: flex-start; background: var(--other); }
+.msg-system { align-self: center; background: var(--system); color: white; font-weight: 600; }
+.msg-system .msg-time { color: #e5e7eb; font-weight: 400; }
+.msg-user { font-weight: 700; }
+.msg-time { opacity: .8; }
+
+.chat-form {
+  display: grid; grid-template-columns: 1fr auto; gap: .5rem; padding: .75rem; border-top: 1px solid #1f2937; background: var(--card);
+}
+.chat-form input {
+  padding: .7rem .9rem; border-radius: 10px; border: 1px solid #1f2937; background: #0b1220; color: var(--text);
+}
